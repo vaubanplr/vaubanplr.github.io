@@ -54,6 +54,9 @@ h2{font-size:32px;line-height:1.2;font-weight:600;letter-spacing:-.01em;max-widt
 .top nav a:hover{color:var(--on-dark)}
 .top nav a[aria-current="page"]{color:var(--on-dark);box-shadow:inset 0 -2px 0 var(--accent)}
 .top nav a.cta{color:var(--accent);font-weight:500}
+.top .lang{display:inline-flex;align-items:center;gap:6px;padding-left:22px;border-left:1px solid var(--rule-dark);font-family:var(--mono);font-size:13px;letter-spacing:.06em}
+.top .lang span{padding:0 6px;color:var(--on-dark);font-weight:600}
+.top .lang a{padding:12px 6px;color:#8E989E}
 
 /* Accroches */
 .hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:40px 64px;padding-block:72px}
@@ -187,6 +190,9 @@ footer .wordmark{font-size:17px}
 
 @media (max-width:520px){
   .wrap{padding-inline:20px}
+  .top .wrap{position:relative}
+  .top nav{flex-basis:100%}
+  .top .lang{position:absolute;top:14px;right:14px;height:44px;padding-left:0;border-left:0}
   .block{padding-block:56px}
   .hero .wrap{padding-block:48px}
   h2{font-size:27px}
