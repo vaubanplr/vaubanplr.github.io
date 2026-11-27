@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VaubanPLR · ServiceNow Advisory and Lab</title>
+<meta name="description" content="VaubanPLR inc., Montréal: ServiceNow architecture advisory by Pascal Paillocher, Certified Technical Architect (CTA), and VaubanPLR Lab, his own applications.">
+<meta property="og:title" content="VaubanPLR · ServiceNow Advisory and Lab">
+<meta property="og:description" content="ServiceNow architecture advisory, and VaubanPLR Lab, my own applications.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.vaubanplr.com/en/">
+<link rel="alternate" hreflang="fr" href="https://www.vaubanplr.com/">
+<link rel="alternate" hreflang="en" href="https://www.vaubanplr.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.vaubanplr.com/">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+
+<header class="top dark">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="VaubanPLR, home">
+      <img src="../assets/vaubanplr-tour.svg" alt="" width="40" height="50">
+      <span class="wordmark">Vauban<span>PLR</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="servicenow/">ServiceNow</a>
+      <a href="lab/">Lab</a>
+      <a href="#contact" class="cta">Contact</a>
+      <span class="lang" role="group" aria-label="Language"><a href="../" lang="fr" hreflang="fr" aria-label="Français">FR</a><span aria-current="true">EN</span></span>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero dark">
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="eyebrow">Pascal Paillocher · VaubanPLR inc. · Montréal</p>
+      <h1>ServiceNow architecture advisory and development of my own applications.</h1>
+    </div>
+    <div class="hero-logo">
+      <svg id="tour" class="tour" viewBox="-78 -90 156 194" role="img" aria-label="VaubanPLR logo: a chess rook, bricks at the bottom, printed circuit at the top">
+        <defs>
+          <clipPath id="cut-circuit"><polygon points="-300,290 300,-310 -300,-310"/></clipPath>
+          <clipPath id="cut-brique"><polygon points="-300,296 300,-304 300,296"/></clipPath>
+          <clipPath id="silhouette"><polygon points="-70.0,95.0 -70.0,74.0 -60.0,74.0 -60.0,60.0 -50.0,60.0 -50.0,46.0 -38.0,46.0 -30.0,-26.0 -52.0,-40.0 -50.0,-82.0 -25.0,-82.0 -25.0,-62.0 -12.5,-62.0 -12.5,-82.0 12.5,-82.0 12.5,-62.0 25.0,-62.0 25.0,-82.0 50.0,-82.0 52.0,-40.0 30.0,-26.0 38.0,46.0 50.0,46.0 50.0,60.0 60.0,60.0 60.0,74.0 70.0,74.0 70.0,95.0"/></clipPath>
+        </defs>
+        <g clip-path="url(#cut-circuit)">
+          <polygon points="16,-23 16,9 -16,9" fill="#3DBE7E"/>
+          <polyline points="-9.0,-23.0 -9.0,-38.5 -37.5,-67.0 -37.5,-73.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
+          <polyline points="0.0,-23.0 0.0,-73.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
+          <polyline points="9.0,-23.0 9.0,-38.5 37.5,-67.0 37.5,-73.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
+          <polyline points="-16.0,-1.0 -25.0,-1.0 -25.0,38.0 -45.0,58.0 -45.0,84.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
+          <polyline points="-8.8,15.0 -8.8,44.0 -22.0,57.2 -22.0,84.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
+          <polyline points="0.0,15.0 0.0,84.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
+          <polyline points="8.8,15.0 8.8,44.0 22.0,57.2 22.0,84.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
+          <polyline points="22.0,1.8 27.0,1.8 27.0,38.0 45.0,56.0 45.0,84.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
+          <polyline points="-16,9 -16,-23 16,-23" fill="none" stroke="#3DBE7E" stroke-width="3.8" stroke-linecap="square"/>
+          <path d="M16.0 -15.8L22.0 -15.8M-8.8 9.0L-8.8 15.0M16.0 -7.0L22.0 -7.0M0.0 9.0L0.0 15.0M16.0 1.8L22.0 1.8M8.8 9.0L8.8 15.0" stroke="#3DBE7E" stroke-width="2.8"/>
+          <g fill="#3DBE7E"><rect x="-41.5" y="-77.0" width="8" height="8"/><rect x="-4.0" y="-77.0" width="8" height="8"/><rect x="33.5" y="-77.0" width="8" height="8"/><rect x="-49.0" y="80.0" width="8" height="8"/><rect x="-26.0" y="80.0" width="8" height="8"/><rect x="-4.0" y="80.0" width="8" height="8"/><rect x="18.0" y="80.0" width="8" height="8"/><rect x="41.0" y="80.0" width="8" height="8"/></g>
+          <text x="-9.4" y="-9.2" class="bit">0</text><text x="-1.5" y="-9.2" class="bit">1</text>
+        </g>
+        <g clip-path="url(#cut-brique)" fill="#E9ECEA">
+          <polygon points="-51.0,-61.1 -50.1,-80.8 -31.2,-80.8 -31.2,-61.1"/>
+          <polygon points="-28.8,-61.1 -28.8,-80.8 -25.0,-80.8 -25.0,-62.0 -12.5,-62.0 -12.5,-80.8 10.8,-80.8 10.8,-61.1"/>
+          <polygon points="13.2,-61.1 13.2,-62.0 25.0,-62.0 25.0,-80.8 50.1,-80.8 51.0,-61.1"/>
+          <polygon points="-49.8,-39.0 -49.8,-58.7 -10.2,-58.7 -10.2,-39.0"/>
+          <polygon points="-7.8,-38.9 -7.8,-58.7 31.8,-58.7 31.8,-39.0"/>
+          <polygon points="34.2,-40.4 34.2,-58.7 51.1,-58.7 51.2,-57.3"/>
+          <polygon points="-31.2,-36.5 -31.2,-16.8 -31.2,-26.8 -46.6,-36.5"/>
+          <polygon points="10.7,-16.8 -28.8,-16.8 -28.8,-36.6 10.8,-36.5 10.8,-17.0"/>
+          <polygon points="13.2,-19.4 13.2,-36.6 30.4,-36.6"/>
+          <polygon points="-10.2,-14.4 -10.2,4.0 -11.5,5.3 -33.5,5.3 -31.3,-14.4"/>
+          <polygon points="-7.8,1.6 -7.8,-14.4 8.3,-14.4"/>
+          <polygon points="-31.2,7.7 -31.2,25.0 -33.6,27.4 -35.9,27.4 -33.7,7.7"/>
+          <polygon points="-28.8,22.6 -28.8,7.7 -13.9,7.7"/>
+          <polygon points="34.2,-38.9 34.2,-41.2 51.1,-58.1 52.0,-40.0 50.4,-39.0"/>
+          <polygon points="13.2,-16.8 13.2,-20.2 29.6,-36.6 46.6,-36.5 30.0,-26.0 31.0,-16.8"/>
+          <polygon points="-10.2,3.2 -10.2,5.3 -12.3,5.3"/>
+          <polygon points="-7.8,5.3 -7.8,0.8 7.4,-14.4 31.3,-14.4 31.8,-9.8 31.8,5.3"/>
+          <polygon points="-31.2,24.2 -31.2,27.4 -34.4,27.4"/>
+          <polygon points="-28.8,27.4 -28.8,21.8 -14.7,7.7 10.8,7.7 10.8,27.4"/>
+          <polygon points="13.2,27.4 13.2,7.7 33.7,7.7 35.9,27.4"/>
+          <polygon points="-10.2,29.8 -10.2,49.5 -49.8,49.5 -49.8,46.0 -38.0,46.0 -36.2,29.8"/>
+          <polygon points="-7.8,49.5 -7.8,29.8 31.8,29.8 31.8,49.5"/>
+          <polygon points="34.2,49.5 34.2,29.8 36.2,29.8 38.0,46.0 50.0,46.0 50.0,49.5"/>
+          <polygon points="-31.2,51.9 -31.2,71.7 -60.0,71.7 -60.0,60.0 -50.0,60.0 -50.0,52.0"/>
+          <polygon points="-28.8,71.7 -28.8,52.0 10.8,51.9 10.8,71.7"/>
+          <polygon points="13.2,71.7 13.2,52.0 50.0,52.0 50.0,60.0 52.8,60.0 52.8,71.7"/>
+          <polygon points="55.2,71.7 55.2,60.0 60.0,60.0 60.0,71.7"/>
+          <polygon points="-52.2,74.1 -52.2,93.8 -70.0,93.8 -70.0,74.1"/>
+          <polygon points="-10.2,74.1 -10.2,93.8 -49.8,93.8 -49.8,74.1"/>
+          <polygon points="-7.8,93.8 -7.8,74.1 31.8,74.1 31.8,93.8"/>
+          <polygon points="34.2,93.8 34.2,74.1 70.0,74.1 70.0,93.8"/>
+        </g>
+        <g clip-path="url(#silhouette)"><line class="seam" x1="-150" y1="143" x2="150" y2="-157" stroke="#3DBE7E" stroke-width="2.6"/></g>
+        <polygon points="-70.0,95.0 -70.0,74.0 -60.0,74.0 -60.0,60.0 -50.0,60.0 -50.0,46.0 -38.0,46.0 -30.0,-26.0 -52.0,-40.0 -50.0,-82.0 -25.0,-82.0 -25.0,-62.0 -12.5,-62.0 -12.5,-82.0 12.5,-82.0 12.5,-62.0 25.0,-62.0 25.0,-82.0 50.0,-82.0 52.0,-40.0 30.0,-26.0 38.0,46.0 50.0,46.0 50.0,60.0 60.0,60.0 60.0,74.0 70.0,74.0 70.0,95.0" fill="none" stroke="#E9ECEA" stroke-width="3.8" stroke-linejoin="miter"/>
+      </svg>
+    </div>
+  </div>
+  <div class="wrap doors">
+    <a class="door brick" href="servicenow/">
+      <span class="eyebrow">Advisory</span>
+      <span class="name">Vauban<span>PLR</span> ServiceNow</span>
+      <p>My advisory practice: ServiceNow platform architecture and governance, as a Certified Technical Architect (CTA).</p>
+      <span class="go">See the ServiceNow services</span>
+      <span class="wall" aria-hidden="true"><i class="course c5"></i><i class="course c4"></i><i class="course c3"></i><i class="course c2"></i><i class="course c1"></i></span>
+    </a>
+    <a class="door circuit" href="lab/">
+      <svg class="flask" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+        <path d="M18 6h12"/>
+        <path d="M20 6v13L8.6 38.8A2.6 2.6 0 0 0 10.9 42.6h26.2a2.6 2.6 0 0 0 2.3-3.8L28 19V6"/>
+        <path d="M13.6 31h20.8"/>
+        <circle cx="24" cy="25" r="1.8"/>
+        <rect class="pad" x="18" y="34.5" width="4" height="4"/>
+        <rect class="pad" x="26.5" y="33.5" width="3" height="3"/>
+      </svg>
+      <span class="eyebrow">Projects</span>
+      <span class="name">Vauban<span>PLR</span> Lab</span>
+      <p>My applications and software projects, designed and built outside consulting engagements.</p>
+      <span class="go">Explore the Lab</span>
+      <svg class="motif" viewBox="0 0 520 112" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" focusable="false">
+        <!-- Minimal microcontroller circuit: crystal with its two capacitors, decoupling capacitor, LED with its resistor, programming header, ground rail. -->
+        <g class="nets" fill="none" stroke="#E9ECEA" stroke-opacity=".42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M44 96H494"/>
+          <path d="M396 46H372L356 30H214V74"/>
+          <path d="M396 62H250V74"/>
+          <path d="M396 78H380M352 78H340M325 78H310V96"/>
+          <path d="M300 30V38M300 54V62"/>
+          <path d="M250 79V96M214 79V96"/>
+          <path d="M416 30V18H112"/>
+          <path d="M432 30V6H112"/>
+          <path d="M448 30V22L464 6H520"/>
+          <path d="M468 50H494V18H520"/>
+          <path d="M494 50V68M494 73V96"/>
+          <path d="M416 94V96M448 94V96"/>
+          <path d="M108 34V96"/>
+          <path d="M36 100H52M40 104H48M43 108H45"/>
+        </g>
+        <path class="flow" d="M112 18H416V30"/>
+        <path class="flow" d="M112 6H432V30"/>
+        <g fill="none" stroke="#3DBE7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M380 78l-3.5-5l-7 10l-7-10l-7 10l-3.5-5"/>
+          <path d="M325 72V84"/>
+          <path class="rays" d="M333 88l-4 5M339 88l-4 5"/>
+          <path d="M292 38H308M292 54H308"/>
+          <rect x="293" y="41" width="14" height="10"/>
+          <path d="M242 74H258M242 79H258M206 74H222M206 79H222M486 68H502M486 73H502"/>
+          <path d="M396 46h8M396 62h8M396 78h8M460 50h8M416 30v8M432 30v8M448 30v8M416 86v8M448 86v8"/>
+        </g>
+        <path class="led" d="M340 72V84L326 78Z" fill="#3DBE7E"/>
+        <path d="M460 38V86H404Z" fill="#3DBE7E"/>
+        <path d="M404 86V38H460" fill="none" stroke="#3DBE7E" stroke-width="3" stroke-linecap="square"/>
+        <g fill="#3DBE7E">
+          <rect x="104" y="2" width="8" height="8"/>
+          <rect x="104" y="14" width="8" height="8"/>
+          <rect x="104" y="26" width="8" height="8"/>
+        </g>
+        <g fill="#C9CFCC">
+          <circle cx="300" cy="30" r="2.6"/><circle cx="300" cy="62" r="2.6"/><circle cx="494" cy="50" r="2.6"/>
+          <circle cx="310" cy="96" r="2.6"/><circle cx="250" cy="96" r="2.6"/><circle cx="214" cy="96" r="2.6"/>
+          <circle cx="108" cy="96" r="2.6"/><circle cx="416" cy="96" r="2.6"/><circle cx="448" cy="96" r="2.6"/>
+        </g>
+      </svg>
+    </a>
+  </div>
+</section>
+
+<section id="contact" class="white">
+  <div class="wrap block split">
+    <div class="head">
+      <p class="eyebrow">About</p>
+      <h2>Pascal Paillocher</h2>
+    </div>
+    <div class="body stack">
+      <p>ServiceNow Certified Technical Architect (CTA), based in Montréal. VaubanPLR inc. is my company: it is home to my advisory practice and my software projects.</p>
+      <a class="mail" href="mailto:pascal.paillocher@vaubanplr.com">pascal.paillocher@vaubanplr.com</a>
+      <a class="link" href="https://www.linkedin.com/in/pascal-paillocher/">linkedin.com/in/pascal-paillocher</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="dark">
+  <div class="wrap">
+    <span class="wordmark">Vauban<span>PLR</span></span>
+    <span>© 2026 VaubanPLR inc. · Business corporation incorporated in Québec · Montréal, Québec, Canada</span>
+  </div>
+</footer>
+
+<script>
+/* La coupe de la tour suit le pointeur : tout en briques côté Conseil, tout en circuit côté Lab. */
+(function(){
+  var svg=document.getElementById('tour'), stage=document.querySelector('.hero');
+  if(!svg||!stage) return;
+  var cC=svg.querySelector('#cut-circuit polygon'), cB=svg.querySelector('#cut-brique polygon'), seam=svg.querySelector('.seam');
+  var REST=-7, MIN=-168, MAX=180, cur=REST, target=REST, raf=0, lock=false;
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hover=matchMedia('(hover: hover)').matches;
+  function draw(c){
+    var a=c-3, b=c+3;
+    cC.setAttribute('points','-300,'+(a+300)+' 300,'+(a-300)+' -300,'+(a-300));
+    cB.setAttribute('points','-300,'+(b+300)+' 300,'+(b-300)+' 300,'+(b+300));
+    seam.setAttribute('y1',c+150); seam.setAttribute('y2',c-150);
+  }
+  function tick(){
+    cur+=(target-cur)*0.16;
+    if(Math.abs(target-cur)<0.4) cur=target;
+    draw(cur);
+    if(cur===target){ raf=0; svg.classList.remove('moving'); } else raf=requestAnimationFrame(tick);
+  }
+  function go(c){
+    target=Math.max(MIN,Math.min(MAX,c));
+    if(reduce){ cur=target; draw(cur); return; }
+    svg.classList.add('moving');
+    if(!raf) raf=requestAnimationFrame(tick);
+  }
+  function bind(sel,value){
+    var el=document.querySelector(sel); if(!el) return;
+    function on(){ lock=true; go(value); }
+    function off(){ lock=false; }
+    el.addEventListener('pointerenter',on); el.addEventListener('pointerleave',off);
+    el.addEventListener('focus',on); el.addEventListener('blur',function(){ off(); go(REST); });
+  }
+  bind('.door.brick',MIN); bind('.door.circuit',MAX);
+  if(hover){
+    stage.addEventListener('pointermove',function(e){
+      if(lock) return;
+      var r=stage.getBoundingClientRect();
+      go(MIN+(MAX-MIN)*((e.clientX-r.left)/r.width));
+    });
+    stage.addEventListener('pointerleave',function(){ lock=false; go(REST); });
+  } else {
+    /* Écrans tactiles : la coupe oscille doucement et les tuiles s'animent quand elles sont à l'écran. */
+    if(!reduce){
+      var t0=performance.now();
+      (function amb(now){ draw(-7+70*Math.sin((now-t0)/2100)); requestAnimationFrame(amb); })(t0);
+    }
+    if('IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(es){ es.forEach(function(e){ e.target.classList.toggle('live',e.intersectionRatio>0.6); }); },{threshold:[0,0.6,1]});
+      document.querySelectorAll('.door').forEach(function(d){ io.observe(d); });
+    }
+  }
+  draw(REST);
+})();
+</script>
+</body>
+</html>
