@@ -40,61 +40,68 @@
       <h1>Architecture et conseil ServiceNow.</h1>
     </div>
     <div class="hero-logo">
-      <svg id="tour" class="tour" viewBox="-78 -90 156 194" role="img" aria-label="Logo VaubanPLR : une tour d'échecs, briques en bas, circuit imprimé en haut">
+      <svg id="tour" class="tour intro" viewBox="-78 -90 156 194" role="img" aria-label="Logo VaubanPLR : une tour d'échecs, briques en bas, circuit imprimé en haut">
         <defs>
           <clipPath id="cut-circuit"><polygon points="-300,290 300,-310 -300,-310"/></clipPath>
           <clipPath id="cut-brique"><polygon points="-300,296 300,-304 300,296"/></clipPath>
           <clipPath id="silhouette"><polygon points="-70.0,95.0 -70.0,74.0 -60.0,74.0 -60.0,60.0 -50.0,60.0 -50.0,46.0 -38.0,46.0 -30.0,-26.0 -52.0,-40.0 -50.0,-82.0 -25.0,-82.0 -25.0,-62.0 -12.5,-62.0 -12.5,-82.0 12.5,-82.0 12.5,-62.0 25.0,-62.0 25.0,-82.0 50.0,-82.0 52.0,-40.0 30.0,-26.0 38.0,46.0 50.0,46.0 50.0,60.0 60.0,60.0 60.0,74.0 70.0,74.0 70.0,95.0"/></clipPath>
         </defs>
-        <g clip-path="url(#cut-circuit)">
-          <polygon points="16,-23 16,9 -16,9" fill="#3DBE7E"/>
-          <polyline points="-9.0,-23.0 -9.0,-38.5 -37.5,-67.0 -37.5,-73.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
-          <polyline points="0.0,-23.0 0.0,-73.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
-          <polyline points="9.0,-23.0 9.0,-38.5 37.5,-67.0 37.5,-73.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
-          <polyline points="-16.0,-1.0 -25.0,-1.0 -25.0,38.0 -45.0,58.0 -45.0,84.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
-          <polyline points="-8.8,15.0 -8.8,44.0 -22.0,57.2 -22.0,84.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
-          <polyline points="0.0,15.0 0.0,84.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
-          <polyline points="8.8,15.0 8.8,44.0 22.0,57.2 22.0,84.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
-          <polyline points="22.0,1.8 27.0,1.8 27.0,38.0 45.0,56.0 45.0,84.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
-          <polyline points="-16,9 -16,-23 16,-23" fill="none" stroke="#3DBE7E" stroke-width="3.8" stroke-linecap="square"/>
-          <path d="M16.0 -15.8L22.0 -15.8M-8.8 9.0L-8.8 15.0M16.0 -7.0L22.0 -7.0M0.0 9.0L0.0 15.0M16.0 1.8L22.0 1.8M8.8 9.0L8.8 15.0" stroke="#3DBE7E" stroke-width="2.8"/>
-          <g fill="#3DBE7E"><rect x="-41.5" y="-77.0" width="8" height="8"/><rect x="-4.0" y="-77.0" width="8" height="8"/><rect x="33.5" y="-77.0" width="8" height="8"/><rect x="-49.0" y="80.0" width="8" height="8"/><rect x="-26.0" y="80.0" width="8" height="8"/><rect x="-4.0" y="80.0" width="8" height="8"/><rect x="18.0" y="80.0" width="8" height="8"/><rect x="41.0" y="80.0" width="8" height="8"/></g>
-          <text x="-9.4" y="-9.2" class="bit">0</text><text x="-1.5" y="-9.2" class="bit">1</text>
+        <g class="g-circuit" clip-path="url(#cut-circuit)">
+          <polygon class="chip" points="16,-23 16,9 -16,9" fill="#3DBE7E"/>
+          <polyline class="tr" pathLength="1" points="-9.0,-23.0 -9.0,-38.5 -37.5,-67.0 -37.5,-73.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
+          <polyline class="tr" pathLength="1" points="0.0,-23.0 0.0,-73.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
+          <polyline class="tr" pathLength="1" points="9.0,-23.0 9.0,-38.5 37.5,-67.0 37.5,-73.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
+          <polyline class="tr" pathLength="1" points="-16.0,-1.0 -25.0,-1.0 -25.0,38.0 -45.0,58.0 -45.0,84.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
+          <polyline class="tr" pathLength="1" points="-8.8,15.0 -8.8,44.0 -22.0,57.2 -22.0,84.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
+          <polyline class="tr" pathLength="1" points="0.0,15.0 0.0,84.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
+          <polyline class="tr" pathLength="1" points="8.8,15.0 8.8,44.0 22.0,57.2 22.0,84.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
+          <polyline class="tr" pathLength="1" points="22.0,1.8 27.0,1.8 27.0,38.0 45.0,56.0 45.0,84.0" fill="none" stroke="#E9ECEA" stroke-width="2.4" stroke-linejoin="round"/>
+          <polyline class="fl" points="-9.0,-23.0 -9.0,-38.5 -37.5,-67.0 -37.5,-73.0"/>
+          <polyline class="fl" points="0.0,-23.0 0.0,-73.0"/>
+          <polyline class="fl" points="9.0,-23.0 9.0,-38.5 37.5,-67.0 37.5,-73.0"/>
+          <polyline class="fl" points="-16.0,-1.0 -25.0,-1.0 -25.0,38.0 -45.0,58.0 -45.0,84.0"/>
+          <polyline class="fl" points="-8.8,15.0 -8.8,44.0 -22.0,57.2 -22.0,84.0"/>
+          <polyline class="fl" points="0.0,15.0 0.0,84.0"/>
+          <polyline class="fl" points="8.8,15.0 8.8,44.0 22.0,57.2 22.0,84.0"/>
+          <polyline class="fl" points="22.0,1.8 27.0,1.8 27.0,38.0 45.0,56.0 45.0,84.0"/>
+          <polyline class="chip" points="-16,9 -16,-23 16,-23" fill="none" stroke="#3DBE7E" stroke-width="3.8" stroke-linecap="square"/>
+          <path class="chip" d="M16.0 -15.8L22.0 -15.8M-8.8 9.0L-8.8 15.0M16.0 -7.0L22.0 -7.0M0.0 9.0L0.0 15.0M16.0 1.8L22.0 1.8M8.8 9.0L8.8 15.0" stroke="#3DBE7E" stroke-width="2.8"/>
+          <g class="pads" fill="#3DBE7E"><rect x="-41.5" y="-77.0" width="8" height="8"/><rect x="-4.0" y="-77.0" width="8" height="8"/><rect x="33.5" y="-77.0" width="8" height="8"/><rect x="-49.0" y="80.0" width="8" height="8"/><rect x="-26.0" y="80.0" width="8" height="8"/><rect x="-4.0" y="80.0" width="8" height="8"/><rect x="18.0" y="80.0" width="8" height="8"/><rect x="41.0" y="80.0" width="8" height="8"/></g>
+          <text x="-9.4" y="-9.2" class="bit chip">0</text><text x="-1.5" y="-9.2" class="bit chip">1</text>
         </g>
-        <g clip-path="url(#cut-brique)" fill="#E9ECEA">
-          <polygon points="-51.0,-61.1 -50.1,-80.8 -31.2,-80.8 -31.2,-61.1"/>
-          <polygon points="-28.8,-61.1 -28.8,-80.8 -25.0,-80.8 -25.0,-62.0 -12.5,-62.0 -12.5,-80.8 10.8,-80.8 10.8,-61.1"/>
-          <polygon points="13.2,-61.1 13.2,-62.0 25.0,-62.0 25.0,-80.8 50.1,-80.8 51.0,-61.1"/>
-          <polygon points="-49.8,-39.0 -49.8,-58.7 -10.2,-58.7 -10.2,-39.0"/>
-          <polygon points="-7.8,-38.9 -7.8,-58.7 31.8,-58.7 31.8,-39.0"/>
-          <polygon points="34.2,-40.4 34.2,-58.7 51.1,-58.7 51.2,-57.3"/>
-          <polygon points="-31.2,-36.5 -31.2,-16.8 -31.2,-26.8 -46.6,-36.5"/>
-          <polygon points="10.7,-16.8 -28.8,-16.8 -28.8,-36.6 10.8,-36.5 10.8,-17.0"/>
-          <polygon points="13.2,-19.4 13.2,-36.6 30.4,-36.6"/>
-          <polygon points="-10.2,-14.4 -10.2,4.0 -11.5,5.3 -33.5,5.3 -31.3,-14.4"/>
-          <polygon points="-7.8,1.6 -7.8,-14.4 8.3,-14.4"/>
-          <polygon points="-31.2,7.7 -31.2,25.0 -33.6,27.4 -35.9,27.4 -33.7,7.7"/>
-          <polygon points="-28.8,22.6 -28.8,7.7 -13.9,7.7"/>
-          <polygon points="34.2,-38.9 34.2,-41.2 51.1,-58.1 52.0,-40.0 50.4,-39.0"/>
-          <polygon points="13.2,-16.8 13.2,-20.2 29.6,-36.6 46.6,-36.5 30.0,-26.0 31.0,-16.8"/>
-          <polygon points="-10.2,3.2 -10.2,5.3 -12.3,5.3"/>
-          <polygon points="-7.8,5.3 -7.8,0.8 7.4,-14.4 31.3,-14.4 31.8,-9.8 31.8,5.3"/>
-          <polygon points="-31.2,24.2 -31.2,27.4 -34.4,27.4"/>
-          <polygon points="-28.8,27.4 -28.8,21.8 -14.7,7.7 10.8,7.7 10.8,27.4"/>
-          <polygon points="13.2,27.4 13.2,7.7 33.7,7.7 35.9,27.4"/>
-          <polygon points="-10.2,29.8 -10.2,49.5 -49.8,49.5 -49.8,46.0 -38.0,46.0 -36.2,29.8"/>
-          <polygon points="-7.8,49.5 -7.8,29.8 31.8,29.8 31.8,49.5"/>
-          <polygon points="34.2,49.5 34.2,29.8 36.2,29.8 38.0,46.0 50.0,46.0 50.0,49.5"/>
-          <polygon points="-31.2,51.9 -31.2,71.7 -60.0,71.7 -60.0,60.0 -50.0,60.0 -50.0,52.0"/>
-          <polygon points="-28.8,71.7 -28.8,52.0 10.8,51.9 10.8,71.7"/>
-          <polygon points="13.2,71.7 13.2,52.0 50.0,52.0 50.0,60.0 52.8,60.0 52.8,71.7"/>
-          <polygon points="55.2,71.7 55.2,60.0 60.0,60.0 60.0,71.7"/>
-          <polygon points="-52.2,74.1 -52.2,93.8 -70.0,93.8 -70.0,74.1"/>
-          <polygon points="-10.2,74.1 -10.2,93.8 -49.8,93.8 -49.8,74.1"/>
-          <polygon points="-7.8,93.8 -7.8,74.1 31.8,74.1 31.8,93.8"/>
-          <polygon points="34.2,93.8 34.2,74.1 70.0,74.1 70.0,93.8"/>
+        <g class="g-brique" clip-path="url(#cut-brique)" fill="#E9ECEA">
+          <polygon style="--r:7" points="-51.0,-61.1 -50.1,-80.8 -31.2,-80.8 -31.2,-61.1"/>
+          <polygon style="--r:7" points="-28.8,-61.1 -28.8,-80.8 -25.0,-80.8 -25.0,-62.0 -12.5,-62.0 -12.5,-80.8 10.8,-80.8 10.8,-61.1"/>
+          <polygon style="--r:7" points="13.2,-61.1 13.2,-62.0 25.0,-62.0 25.0,-80.8 50.1,-80.8 51.0,-61.1"/>
+          <polygon style="--r:6" points="-49.8,-39.0 -49.8,-58.7 -10.2,-58.7 -10.2,-39.0"/>
+          <polygon style="--r:6" points="-7.8,-38.9 -7.8,-58.7 31.8,-58.7 31.8,-39.0"/>
+          <polygon style="--r:6" points="34.2,-40.4 34.2,-58.7 51.1,-58.7 51.2,-57.3"/>
+          <polygon style="--r:5" points="-31.2,-36.5 -31.2,-16.8 -31.2,-26.8 -46.6,-36.5"/>
+          <polygon style="--r:5" points="10.7,-16.8 -28.8,-16.8 -28.8,-36.6 10.8,-36.5 10.8,-17.0"/>
+          <polygon style="--r:5" points="13.2,-19.4 13.2,-36.6 30.4,-36.6"/>
+          <polygon style="--r:4" points="-10.2,-14.4 -10.2,4.0 -11.5,5.3 -33.5,5.3 -31.3,-14.4"/>
+          <polygon style="--r:4" points="-7.8,1.6 -7.8,-14.4 8.3,-14.4"/>
+          <polygon style="--r:3" points="-31.2,7.7 -31.2,25.0 -33.6,27.4 -35.9,27.4 -33.7,7.7"/>
+          <polygon style="--r:3" points="-28.8,22.6 -28.8,7.7 -13.9,7.7"/>
+          <polygon style="--r:6" points="34.2,-38.9 34.2,-41.2 51.1,-58.1 52.0,-40.0 50.4,-39.0"/>
+          <polygon style="--r:5" points="13.2,-16.8 13.2,-20.2 29.6,-36.6 46.6,-36.5 30.0,-26.0 31.0,-16.8"/>
+          <polygon style="--r:4" points="-10.2,3.2 -10.2,5.3 -12.3,5.3"/>
+          <polygon style="--r:4" points="-7.8,5.3 -7.8,0.8 7.4,-14.4 31.3,-14.4 31.8,-9.8 31.8,5.3"/>
+          <polygon style="--r:3" points="-31.2,24.2 -31.2,27.4 -34.4,27.4"/>
+          <polygon style="--r:3" points="-28.8,27.4 -28.8,21.8 -14.7,7.7 10.8,7.7 10.8,27.4"/>
+          <polygon style="--r:3" points="13.2,27.4 13.2,7.7 33.7,7.7 35.9,27.4"/>
+          <polygon style="--r:2" points="-10.2,29.8 -10.2,49.5 -49.8,49.5 -49.8,46.0 -38.0,46.0 -36.2,29.8"/>
+          <polygon style="--r:2" points="-7.8,49.5 -7.8,29.8 31.8,29.8 31.8,49.5"/>
+          <polygon style="--r:2" points="34.2,49.5 34.2,29.8 36.2,29.8 38.0,46.0 50.0,46.0 50.0,49.5"/>
+          <polygon style="--r:1" points="-31.2,51.9 -31.2,71.7 -60.0,71.7 -60.0,60.0 -50.0,60.0 -50.0,52.0"/>
+          <polygon style="--r:1" points="-28.8,71.7 -28.8,52.0 10.8,51.9 10.8,71.7"/>
+          <polygon style="--r:1" points="13.2,71.7 13.2,52.0 50.0,52.0 50.0,60.0 52.8,60.0 52.8,71.7"/>
+          <polygon style="--r:1" points="55.2,71.7 55.2,60.0 60.0,60.0 60.0,71.7"/>
+          <polygon style="--r:0" points="-52.2,74.1 -52.2,93.8 -70.0,93.8 -70.0,74.1"/>
+          <polygon style="--r:0" points="-10.2,74.1 -10.2,93.8 -49.8,93.8 -49.8,74.1"/>
+          <polygon style="--r:0" points="-7.8,93.8 -7.8,74.1 31.8,74.1 31.8,93.8"/>
+          <polygon style="--r:0" points="34.2,93.8 34.2,74.1 70.0,74.1 70.0,93.8"/>
         </g>
-        <g clip-path="url(#silhouette)"><line class="seam" x1="-150" y1="143" x2="150" y2="-157" stroke="#3DBE7E" stroke-width="2.6"/></g>
         <polygon points="-70.0,95.0 -70.0,74.0 -60.0,74.0 -60.0,60.0 -50.0,60.0 -50.0,46.0 -38.0,46.0 -30.0,-26.0 -52.0,-40.0 -50.0,-82.0 -25.0,-82.0 -25.0,-62.0 -12.5,-62.0 -12.5,-82.0 12.5,-82.0 12.5,-62.0 25.0,-62.0 25.0,-82.0 50.0,-82.0 52.0,-40.0 30.0,-26.0 38.0,46.0 50.0,46.0 50.0,60.0 60.0,60.0 60.0,74.0 70.0,74.0 70.0,95.0" fill="none" stroke="#E9ECEA" stroke-width="3.8" stroke-linejoin="miter"/>
       </svg>
     </div>
@@ -190,59 +197,25 @@
 </footer>
 
 <script>
-/* La coupe de la tour suit le pointeur : tout en briques côté Conseil, tout en circuit côté Lab. */
+/* Le logo garde sa forme. Il se construit une fois au chargement ; ensuite, pointer une tuile
+   anime la moitié correspondante de la tour : briques pour le conseil, circuit pour le Lab. */
 (function(){
-  var svg=document.getElementById('tour'), stage=document.querySelector('.hero');
-  if(!svg||!stage) return;
-  var cC=svg.querySelector('#cut-circuit polygon'), cB=svg.querySelector('#cut-brique polygon'), seam=svg.querySelector('.seam');
-  var REST=-7, MIN=-168, MAX=180, cur=REST, target=REST, raf=0, lock=false;
-  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var hover=matchMedia('(hover: hover)').matches;
-  function draw(c){
-    var a=c-3, b=c+3;
-    cC.setAttribute('points','-300,'+(a+300)+' 300,'+(a-300)+' -300,'+(a-300));
-    cB.setAttribute('points','-300,'+(b+300)+' 300,'+(b-300)+' 300,'+(b+300));
-    seam.setAttribute('y1',c+150); seam.setAttribute('y2',c-150);
-  }
-  function tick(){
-    cur+=(target-cur)*0.16;
-    if(Math.abs(target-cur)<0.4) cur=target;
-    draw(cur);
-    if(cur===target){ raf=0; svg.classList.remove('moving'); } else raf=requestAnimationFrame(tick);
-  }
-  function go(c){
-    target=Math.max(MIN,Math.min(MAX,c));
-    if(reduce){ cur=target; draw(cur); return; }
-    svg.classList.add('moving');
-    if(!raf) raf=requestAnimationFrame(tick);
-  }
-  function bind(sel,value){
+  var svg=document.getElementById('tour');
+  if(!svg) return;
+  var fin=setTimeout(function(){ svg.classList.remove('intro'); },2600);
+  function bind(sel,cls){
     var el=document.querySelector(sel); if(!el) return;
-    function on(){ lock=true; go(value); }
-    function off(){ lock=false; }
+    function on(){ clearTimeout(fin); svg.classList.remove('intro'); svg.classList.add(cls); }
+    function off(){ svg.classList.remove(cls); }
     el.addEventListener('pointerenter',on); el.addEventListener('pointerleave',off);
-    el.addEventListener('focus',on); el.addEventListener('blur',function(){ off(); go(REST); });
+    el.addEventListener('focus',on); el.addEventListener('blur',off);
   }
-  bind('.door.brick',MIN); bind('.door.circuit',MAX);
-  if(hover){
-    stage.addEventListener('pointermove',function(e){
-      if(lock) return;
-      var r=stage.getBoundingClientRect();
-      go(MIN+(MAX-MIN)*((e.clientX-r.left)/r.width));
-    });
-    stage.addEventListener('pointerleave',function(){ lock=false; go(REST); });
-  } else {
-    /* Écrans tactiles : la coupe oscille doucement et les tuiles s'animent quand elles sont à l'écran. */
-    if(!reduce){
-      var t0=performance.now();
-      (function amb(now){ draw(-7+70*Math.sin((now-t0)/2100)); requestAnimationFrame(amb); })(t0);
-    }
-    if('IntersectionObserver' in window){
-      var io=new IntersectionObserver(function(es){ es.forEach(function(e){ e.target.classList.toggle('live',e.intersectionRatio>0.6); }); },{threshold:[0,0.6,1]});
-      document.querySelectorAll('.door').forEach(function(d){ io.observe(d); });
-    }
+  bind('.door.brick','is-brique'); bind('.door.circuit','is-circuit');
+  /* Écrans tactiles : les tuiles s'animent quand elles sont à l'écran. */
+  if(!matchMedia('(hover: hover)').matches && 'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ e.target.classList.toggle('live',e.intersectionRatio>0.6); }); },{threshold:[0,0.6,1]});
+    document.querySelectorAll('.door').forEach(function(d){ io.observe(d); });
   }
-  draw(REST);
 })();
 </script>
 </body>
